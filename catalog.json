@@ -3,7 +3,7 @@
   "releases": [
     {
       "tag": "fw-v0.1.0",
-      "visible": true,
+      "visible": false,
       "channel": "beta"
     }
   ]
